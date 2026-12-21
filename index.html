@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Kiana Ahmadi | Front-End Developer</title>
+  </head>
+  <body>
+    <header>
+      <h1>Kiana Ahmadi</h1>
+      <nav class="headerflexbox">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!--about section-->
+      <section id="about">
+        <img src="./pics/11.webp" alt="Kiana Ahmadi" id="profilepic" />
+        <p>
+          Hi, I'm Kiana, a 21-year-old front-end developer and computer
+          engineering student. I work with HTML, CSS and JavaScript, build
+          websites with AI assistance, and focus on reviewing and debugging the
+          code. I'm also building K-bot, a physical AI robot. Alongside
+          programming, I taught English for two years and have translated over
+          1,500 manhwa, manga and webtoon chapters. I'm looking for an
+          internship or collaboration to gain real-world experience.
+        </p>
+      </section>
+      <!--skills section-->
+      <section id="skills">
+        <p>What I work with</p>
+        <h2>Skills</h2>
+        <!--html part-->
+        <div class="skillbox">
+          <div class="header">
+            <span>HTML5</span>
+            <span class="level">Advanced</span>
+          </div>
+          <div class="barpercent">
+            <div id="htmlpercent" style="width: 90%"></div>
+          </div>
+        </div>
+        <!--css part-->
+        <div class="skillbox">
+          <div class="header">
+            <span>CSS3</span>
+            <span class="level">High Intermediate</span>
+          </div>
+          <div class="barpercent">
+            <div id="csspercent" style="width: 70%"></div>
+          </div>
+        </div>
+        <!--js part-->
+        <div class="skillbox">
+          <div class="header">
+            <span>JavaScript</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="barpercent">
+            <div id="jspercent" style="width: 50%"></div>
+          </div>
+        </div>
+        <!--python part-->
+        <div class="skillbox">
+          <div class="header">
+            <span>Python</span>
+            <span class="level">Intermediate</span>
+          </div>
+          <div class="barpercent">
+            <div id="pypercent" style="width: 50%"></div>
+          </div>
+        </div>
+        <p>
+          Also familiar with SQL and C++. AI skills: prompt engineering, AI
+          image and video design, and debugging AI-generated code.
+        </p>
+      </section>
+      <!--projects section-->
+      <section id="projects">
+        <p>What I've built</p>
+        <h2 style="color: aliceblue; font-size: 30px">Projects</h2>
+        <h3 class="subhead">JavaScript projects</h3>
+        <!--project1-->
+        <div class="project-cards">
+          <article class="projectcard">
+            <div class="projectimage">
+              <img src="./pics/cart-outline.svg" alt="Project 1" />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Smart shopping cart</h3>
+              <p class="projectdescription">
+                Dynamic pricing, discounts, and stock-aware checkout
+              </p>
+            </div>
+            <a
+              href="https://github.com/kiana-svg/online-shopping"
+              class="gitlink"
+              >View on GitHub</a
+            >
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                A dynamic shopping cart that calculates the final price, applies
+                various discounts, and manages item quantities (add/remove).
+                Shipping cost is calculated based on the total cart value. The
+                system also tracks stock levels — when an item is out of stock,
+                checkout is automatically disabled to prevent a broken user
+                experience.
+              </p>
+            </div>
+          </article>
+          <!--project2-->
+          <article class="projectcard">
+            <div class="projectimage">
+              <img src="./pics/shield.svg" alt="Project 2" />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Secure sign up system</h3>
+              <p class="projectdescription">
+                Registration with captcha, validation, and password recovery.
+              </p>
+            </div>
+            <a
+              href="https://github.com/kiana-svg/Secure-sign-up-system"
+              class="gitlink"
+              >View on GitHub</a
+            >
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                A complete registration and login system featuring a randomly
+                generated captcha (numbers and letters) to prevent spam,
+                password recovery functionality, and automatic user data storage
+                in the database. Client-side validation blocks underage sign-ups
+                and rejects empty or single-space inputs.
+              </p>
+            </div>
+          </article>
+          <!--project3-->
+          <article class="projectcard">
+            <div class="projectimage">
+              <img src="./pics/airplane.svg" alt="Project 3" />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Travel search platform</h3>
+              <p class="projectdescription">
+                Dynamic destination search by city of origin.
+              </p>
+            </div>
+            <a href="https://github.com/kiana-svg/traveling" class="gitlink"
+              >View on GitHub</a
+            >
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                An interactive tour and travel search platform where users enter
+                their city of origin to browse available destinations and trips.
+                Based on the entered city, the corresponding destinations are
+                retrieved and displayed dynamically without requiring reload.
+              </p>
+            </div>
+          </article>
+        </div>
+        <h3 class="subhead">AI and robotics</h3>
+        <div class="project-cards">
+          <article class="projectcard">
+            <div class="projectimage">
+              <img
+                src="./pics/robot-svgrepo-com.svg"
+                alt="Project 4"
+                class="aiprojects"
+              />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">K-bot: physical AI robot</h3>
+              <p class="projectdescription">
+                Cat-shaped desk robot with animated eyes and a wake word
+              </p>
+            </div>
+            <span class="gitlink disabled">In development</span>
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                A small cat-shaped AI assistant robot. I designed the body in
+                Tinkercad and 3D printed it, and an ESP32 is its brain. Animated
+                eyes on a TFT screen (Arduino C++, TFT_eSPI) show six emotions:
+                normal, happy, angry, sad, shy and scared. I trained a custom
+                “Hey K-bot” wake word in Edge Impulse. Full integration is in
+                progress.
+              </p>
+            </div>
+          </article>
+          <article class="projectcard">
+            <div class="projectimage">
+              <img
+                src="./pics/candle-4-svgrepo-com.svg"
+                alt="Project 5"
+                class="aiprojects"
+              />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Candeliana</h3>
+              <p class="projectdescription">
+                Online shop for candles and stone accessories
+              </p>
+            </div>
+            <a href="https://github.com/kiana-svg/candeliana" class="gitlink"
+              >View on GitHub</a
+            >
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                An e-commerce website for the Candeliana brand, selling candles
+                and stone accessories. Built with AI assistance, then reviewed
+                and debugged by me.
+              </p>
+            </div>
+          </article>
+          <article class="projectcard">
+            <div class="projectimage">
+              <img
+                src="./pics/music-notes-svgrepo-com.svg"
+                alt="Project 6"
+                class="aiprojects"
+              />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Music platform</h3>
+              <p class="projectdescription">
+                Teachers sell classes, shop sells instruments
+              </p>
+            </div>
+            <span class="gitlink disabled">Coming soon</span>
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                A Persian (right-to-left) music platform where teachers list and
+                sell their own classes and instruments are sold. When someone
+                registers for a class, the site recommends instruments that
+                match their level. Built with AI assistance and debugged by me.
+              </p>
+            </div>
+          </article>
+          <article class="projectcard">
+            <div class="projectimage">
+              <img
+                src="./pics/travel-svgrepo-com.svg"
+                alt="Project 7"
+                class="aiprojects"
+              />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Rahgard</h3>
+              <p class="projectdescription">
+                Tours from tour leaders, registration for travelers
+              </p>
+            </div>
+            <a href="https://github.com/kiana-svg/Rahgard" class="gitlink"
+              >View on GitHub</a
+            >
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                A tour platform where tour leaders publish their tours and users
+                browse and register for the ones they like. Built with AI
+                assistance and debugged by me.
+              </p>
+            </div>
+          </article>
+          <article class="projectcard">
+            <div class="projectimage">
+              <img
+                src="./pics/cake-svgrepo-com.svg"
+                alt="Project 8"
+                class="aiprojects"
+              />
+            </div>
+            <div class="project-top">
+              <h3 class="projecttitle">Cake shop website</h3>
+              <p class="projectdescription">Online bakery with 3D visuals</p>
+            </div>
+            <span class="gitlink disabled">In progress</span>
+            <div class="hoverdetail">
+              <p class="hoverdescription">
+                An online cake shop website with a 3D design. Still under
+                development.
+              </p>
+            </div>
+          </article>
+        </div>
+        <p>Hover or tap a card to see details</p>
+      </section>
+      <!--experience section-->
+      <section id="experience">
+        <p>Work</p>
+        <h2>Experience</h2>
+        <div class="exp-item">
+          <h3>Freelance web designer</h3>
+          <p>Designing websites and building a portfolio of projects.</p>
+        </div>
+        <div class="exp-item">
+          <h3>English teacher (2 years)</h3>
+          <p>
+            One year as a school teacher at Toranj Non-Profit Elementary School,
+            and one year at Pars Language Institute, both in Tehranpars.
+          </p>
+        </div>
+        <div class="exp-item">
+          <h3>Instagram page admin (3 years, ongoing)</h3>
+          <p>
+            Managing pages for medical services, consultation and hair-cutting
+            education.
+          </p>
+        </div>
+        <div class="exp-item">
+          <h3>Website admin (6 months)</h3>
+        </div>
+        <div class="exp-item">
+          <h3>IT and administrative support, university office (1 semester)</h3>
+          <p>
+            Installed software, reinstalled Windows and handled day-to-day
+            office tasks.
+          </p>
+        </div>
+        <div class="exp-item">
+          <h3>Translator and assistant manager (since age 14)</h3>
+          <p>
+            Translating manhwa, manga and webtoons, about 1,500 chapters. Now an
+            admin and assistant manager of the translation work.
+          </p>
+        </div>
+      </section>
+      <section id="education">
+        <p>Background</p>
+        <h2>Education</h2>
+        <div class="edu-item">
+          <h3>Computer Engineering</h3>
+          <p>
+            Imam Khomeini Memorial University — since 2023, final semester
+            remaining, GPA 18.70 / 20
+          </p>
+        </div>
+        <div class="edu-item">
+          <h3>JavaScript</h3>
+          <p>
+            Self-taught through hands-on projects, official docs and online
+            courses
+          </p>
+        </div>
+        <div class="edu-item">
+          <h3>HTML &amp; CSS</h3>
+          <p>Sedayi Technical and Vocational School, 2023 – 2024</p>
+        </div>
+        <div class="edu-item">
+          <h3>Certificates</h3>
+          <p>
+            TTC (Teacher Training Course) certificate. Graduate of the Iran
+            Language Institute (Kanoon Zaban Iran).
+          </p>
+        </div>
+        <div class="edu-item">
+          <h3>Languages</h3>
+          <p>English (Advanced), German (B1)</p>
+        </div>
+      </section>
+      <!--contact section-->
+      <section id="contact">
+        <p>Get in touch</p>
+        <h2>Contact</h2>
+        <p>
+          I'm actively looking for internship or collaboration opportunities.
+          Feel free to reach out. <strong> <p style="color: rgb(107, 149, 214);"> Telegram is the best way to contact me.</strong></p>
+        </p>
+        <div class="contact-links">
+          <a href="mailto:Kiyanaahmadi697@gmail.com">
+            <img src="./pics/email.svg" alt="Email" class="linkpics" />
+            <span>Email</span>
+          </a>
+          <a href="https://github.com/kiana-svg" target="_blank">
+            <img
+              src="./pics/github-svgrepo-com.svg"
+              alt="GitHub"
+              class="linkpics"
+            />
+            <span>GitHub</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/kiyana-ahmadi-98a147310?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            target="_blank"
+          >
+            <img src="./pics/linkedin.svg" alt="LinkedIn" class="linkpics" />
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://t.me/Misskiana_19" target="_blank">
+            <img
+              src="./pics/telegram-svgrepo-com.svg"
+              alt="Telegram"
+              class="linkpics"
+            />
+            <span>telegram</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <!--thank you-->
+      <section id="closing">
+        <p>Thanks for stopping by</p>
+        <p>
+          I hope you enjoyed my site. I'm looking forward in hearing from you —
+          feel free to reach out anytime.
+        </p>
+      </section>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
